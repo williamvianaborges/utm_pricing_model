@@ -1,33 +1,55 @@
-This repository contains the reproducible implementation of the numerical simulations presented in the paper “Proposal of a Pricing Model for UTM Service Providers.”
+# Proposal of a Pricing Model for UTM Service Providers
 
-The study proposes a provider-level pricing framework for Unmanned Aircraft System Traffic Management (UTM) services. The model links the tariff charged for a service request to observable operational cost drivers, including reservation time, reserved airspace area, peak-hour use, and procedural complexity.
+## Overview
 
-The Brazilian BR-UTM environment is used as the institutional application context.
+This repository contains the reproducible computational implementation accompanying the manuscript *Proposal of a Pricing Model for UTM Service Providers*.
 
-Repository contents
+The study proposes a provider-level pricing framework for Unmanned Aircraft System Traffic Management (UTM) services, combining cost-based pricing, Activity-Based Costing (ABC), and peak-load pricing principles.
 
-The main notebook is:
+The Brazilian BR-UTM ecosystem is used as the institutional application context.
 
-BR_UTM_Pricing_Simulations_Colab.ipynb
+## Current Version — V5.1
 
-It is compatible with Google Colab and reproduces the deterministic numerical experiments described in the paper.
+The updated computational implementation is available in the [UTM_Pricing_V51_Reproducibility](./UTM_Pricing_V51_Reproducibility) directory.
 
-The notebook includes:
+This version includes:
 
-implementation of the proposed tariff equation;
+- Provider-level cost structure and synthetic demand scenarios.
+- Activity-based cost allocation and tariff parameter calibration.
+- Heterogeneous tariff revenue aggregation.
+- Cost recovery and economic feasibility assessment.
+- Break-even analysis.
+- Economic and markup sensitivity analyses.
+- Monte Carlo simulations of demand uncertainty.
+- Analytical verification of simulation results.
+- Reproducible datasets, tables, and figures.
 
-reproduction of the worked numerical example;
+## Reproducing the Results
 
-synthetic operational scenarios;
+Navigate to the V5.1 directory, install the required Python dependencies, and execute the reproduction script.
 
-adverse-weather scenarios;
+```bash
+cd UTM_Pricing_V51_Reproducibility
+pip install -r requirements.txt
+python reproduce_v51.py
+```
 
-sensitivity analysis of operational variables;
+## Previous Implementation
 
-standardized one-at-a-time sensitivity analysis of model parameters;
+The notebook `BR_UTM_Pricing_Simulations_Colab.ipynb` is retained for historical reference and corresponds to the earlier deterministic implementation of the pricing framework.
 
-tornado-chart visualization;
+## Data and Limitations
 
-sensitivity analysis of the provider remuneration margin; and
+All numerical experiments are based on illustrative synthetic cost and demand assumptions.
 
-export of the simulation results to CSV files.
+The results demonstrate mathematical consistency and conditional economic feasibility but do not constitute empirical validation of actual UTM service providers or their cost drivers.
+
+## Citation
+
+This repository accompanies the manuscript:
+
+*Proposal of a Pricing Model for UTM Service Providers.*
+
+## Reproducibility
+
+The computational implementation is provided to support scientific transparency, reproducibility, and future empirical calibration of the proposed pricing framework.
